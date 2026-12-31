@@ -1,0 +1,572 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Appointments | Law Office of Aisha Tariq</title>
+
+  <meta name="description" content="Schedule an initial consultation with the Law Office of Aisha Tariq Professional Corporation in Brampton, Ontario.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --red: #781c2e;
+      --red-dark: #591421;
+      --text: #202020;
+      --muted: #666666;
+      --border: #e7e2df;
+      --soft: #faf8f7;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.75;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: 0 auto;
+    }
+
+    /* HEADER */
+
+    header {
+      background: white;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      min-height: 95px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .monogram {
+      width: 48px;
+      height: 48px;
+      background: var(--red);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Libre Baskerville", serif;
+      font-size: 21px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: "Libre Baskerville", serif;
+      font-size: 15px;
+      line-height: 1.4;
+      max-width: 330px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      font-size: 14px;
+    }
+
+    nav a {
+      white-space: nowrap;
+      transition: color .2s ease;
+    }
+
+    nav a:hover,
+    nav a[aria-current="page"] {
+      color: var(--red);
+    }
+
+    .nav-button {
+      border: 1px solid var(--red);
+      color: var(--red);
+      padding: 10px 18px;
+    }
+
+    .nav-button:hover {
+      background: var(--red);
+      color: white;
+    }
+
+    /* PAGE INTRODUCTION */
+
+    main {
+      flex: 1;
+    }
+
+    .page-intro {
+      padding: 85px 0 45px;
+    }
+
+    .section-label {
+      color: var(--red);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-family: "Libre Baskerville", serif;
+      font-size: clamp(34px, 5vw, 52px);
+      font-weight: 400;
+      line-height: 1.25;
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      font-family: "Libre Baskerville", serif;
+      font-size: 25px;
+      font-weight: 400;
+      line-height: 1.4;
+      margin-bottom: 18px;
+    }
+
+    p {
+      color: var(--muted);
+      max-width: 790px;
+      margin-bottom: 18px;
+    }
+
+    /* APPOINTMENT CONTENT */
+
+    .appointment-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 75px;
+      padding-bottom: 60px;
+      align-items: start;
+    }
+
+    .information-section {
+      margin-bottom: 40px;
+    }
+
+    .information-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .information-section ul {
+      list-style: none;
+      margin-top: 15px;
+    }
+
+    .information-section li {
+      position: relative;
+      padding: 7px 0 7px 20px;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .information-section li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 18px;
+      width: 7px;
+      height: 1px;
+      background: var(--red);
+    }
+
+    /* BOOKING BOX */
+
+    .booking-box {
+      background: var(--soft);
+      padding: 35px;
+      border-top: 3px solid var(--red);
+    }
+
+    .duration {
+      color: var(--red);
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--red);
+      color: white;
+      padding: 14px 25px;
+      font-size: 14px;
+      font-weight: 500;
+      text-align: center;
+      transition: .2s ease;
+    }
+
+    .button:hover {
+      background: var(--red-dark);
+    }
+
+    .booking-box .button {
+      width: 100%;
+      margin-top: 8px;
+    }
+
+    .booking-details {
+      border-top: 1px solid var(--border);
+      padding-top: 25px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    .booking-details strong {
+      display: block;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 5px;
+    }
+
+    .booking-details p {
+      margin-bottom: 20px;
+    }
+
+    .booking-details a {
+      color: var(--red);
+      overflow-wrap: anywhere;
+    }
+
+    .booking-details a:hover {
+      text-decoration: underline;
+    }
+
+    /* ADDITIONAL INFORMATION */
+
+    .additional-section {
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+    }
+
+    .additional-section p {
+      margin-bottom: 0;
+    }
+
+    .additional-section a {
+      color: var(--red);
+    }
+
+    .disclaimer {
+      border-top: 1px solid var(--border);
+      padding: 25px 0 60px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: var(--red);
+      color: rgba(255,255,255,.78);
+      padding: 48px 0;
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .footer-name {
+      color: white;
+      font-family: "Libre Baskerville", serif;
+      margin-bottom: 4px;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 850px) {
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 24px 0;
+      }
+
+      nav {
+        width: 100%;
+        overflow-x: auto;
+        gap: 20px;
+        padding-bottom: 5px;
+      }
+
+      .nav-button {
+        display: none;
+      }
+
+      .page-intro {
+        padding: 55px 0 30px;
+      }
+
+      .appointment-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-bottom: 40px;
+      }
+
+      .booking-box {
+        padding: 25px;
+        grid-row: 1;
+      }
+
+      .additional-section {
+        padding: 30px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+
+    <a href="index.html" class="brand">
+      <div class="monogram">AT</div>
+
+      <div class="brand-name">
+        Law Office of Aisha Tariq<br>
+        Professional Corporation
+      </div>
+    </a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="practice-areas.html">Practice Areas</a>
+      <a href="about.html">About</a>
+      <a href="appointments.html" aria-current="page">Appointments</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="nav-button">Contact the Office</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- INTRODUCTION -->
+
+  <section class="page-intro">
+    <div class="container">
+
+      <div class="section-label">Appointments</div>
+
+      <h1>Schedule a Consultation</h1>
+
+      <p>
+        An initial consultation provides an opportunity to discuss
+        your legal matter, identify the issues involved, and determine
+        whether further legal advice or representation is required.
+      </p>
+
+    </div>
+  </section>
+
+  <div class="container">
+
+    <div class="appointment-grid">
+
+      <!-- CONSULTATION INFORMATION -->
+
+      <div>
+
+        <section class="information-section">
+
+          <h2>What to Expect</h2>
+
+          <p>
+            During the initial appointment, we may discuss the
+            circumstances of your matter, relevant deadlines,
+            available legal options, and the scope of legal
+            services that may be required.
+          </p>
+
+        </section>
+
+        <section class="information-section">
+
+          <h2>Preparing for Your Appointment</h2>
+
+          <p>
+            Where applicable, please have the following
+            information and documents available:
+          </p>
+
+          <ul>
+            <li>Relevant court or legal documents</li>
+            <li>Upcoming court dates and deadlines</li>
+            <li>A brief chronology of events</li>
+            <li>Any questions you wish to discuss</li>
+          </ul>
+
+        </section>
+
+      </div>
+
+      <!-- BOOKING BOX -->
+
+      <aside class="booking-box">
+
+        <div class="section-label">Online Booking</div>
+
+        <h2>Initial Consultation</h2>
+
+        <div class="duration">15-minute appointment</div>
+
+        <p>
+          Select an available date and time through
+          the online booking calendar.
+        </p>
+
+        <a
+          href="https://bookings.cloud.microsoft/bookwithme/user/3d7d9130e8d544ddbfdc5536a379df52@aishatariqlaw.com/meetingtype/JsG6wXqnuEqoQSdGGZqZBw2?anonymous&amp;ismsaljsauthenabled&amp;ep=mlink"
+          class="button"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Book an Appointment
+        </a>
+
+        <div class="booking-details">
+
+          <strong>Office Location</strong>
+
+          <p>
+            2 County Court Boulevard<br>
+            Brampton, Ontario<br>
+            Canada
+          </p>
+
+          <strong>Telephone</strong>
+
+          <p>
+            <a href="tel:+14372480425">
+              437-248-0425
+            </a>
+          </p>
+
+          <strong>Email</strong>
+
+          <p>
+            <a href="mailto:info@aishatariqlaw.com">
+              info@aishatariqlaw.com
+            </a>
+          </p>
+
+        </div>
+
+      </aside>
+
+    </div>
+
+    <!-- URGENT MATTERS -->
+
+    <section class="additional-section">
+
+      <h2>Urgent Legal Matters</h2>
+
+      <p>
+        If your matter involves an upcoming court appearance,
+        a person in custody, or an approaching legal deadline,
+        please contact the office directly by telephone at
+        <a href="tel:+14372480425">437-248-0425</a>
+        rather than relying solely on the online booking calendar.
+      </p>
+
+    </section>
+
+    <!-- RETAINING COUNSEL -->
+
+    <section class="additional-section">
+
+      <h2>Retaining Legal Counsel</h2>
+
+      <p>
+        Where further legal services are required, the scope
+        of representation, applicable legal fees, and terms
+        of the retainer may be discussed following the
+        initial consultation.
+      </p>
+
+    </section>
+
+    <!-- DISCLAIMER -->
+
+    <div class="disclaimer">
+
+      Booking an appointment does not establish a
+      solicitor-client relationship or confirm that the
+      office has agreed to act on your behalf. Please do
+      not submit confidential documents or information
+      before a conflict check has been completed.
+      Booking an appointment does not extend any applicable
+      legal deadline.
+
+    </div>
+
+  </div>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+
+    <div>
+      <div class="footer-name">
+        Law Office of Aisha Tariq Professional Corporation
+      </div>
+      <div>Barrister &amp; Solicitor</div>
+    </div>
+
+    <div>
+      <a href="mailto:info@aishatariqlaw.com">
+        info@aishatariqlaw.com
+      </a>
+      <br>
+      <a href="tel:+14372480425">
+        437-248-0425
+      </a>
+    </div>
+
+    <div>
+      &copy; 2026 Law Office of Aisha Tariq Professional Corporation
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
